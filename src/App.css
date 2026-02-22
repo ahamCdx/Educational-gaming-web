@@ -1,0 +1,486 @@
+ /* ........ Home Page ........... */
+/* ===== Page Background ===== */
+.home {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* modern dark gradient */
+  background: radial-gradient(circle at top, #0f172a, #020617 70%);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ===== Glass Card ===== */
+.home-card {
+  width: 100%;
+  max-width: 460px;
+
+  padding: 40px 32px;
+  border-radius: 22px;
+  text-align: center;
+
+  /* glass effect */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+
+  color: #e5e7eb;
+}
+
+/* ===== Title ===== */
+.title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+
+  /* gradient text */
+  background: linear-gradient(135deg, #22c55e, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Subtitle ===== */
+.subtitle {
+  font-size: 1rem;
+  color: #cbd5e1;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+/* ===== Button Group ===== */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== Base Button ===== */
+.btn {
+  padding: 13px;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+/* ===== Primary Button ===== */
+.primary {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(34, 197, 94, 0.4);
+}
+
+/* ===== Secondary Buttons ===== */
+.secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e5e7eb;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.secondary:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 768px) {
+  .home-card {
+    padding: 34px 26px;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  .home-card {
+    padding: 26px 18px;
+    border-radius: 18px;
+  }
+
+  .title {
+    font-size: 1.9rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .btn {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+}
+
+
+/* .........Quiz Page........ */
+
+/* ===== Page Background ===== */
+.quiz {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* dark premium gradient */
+  background: radial-gradient(circle at top, #1e293b, #020617 70%);
+
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ===== Glass Card ===== */
+.quiz-card {
+  width: 100%;
+  max-width: 520px;
+
+  padding: 32px 28px;
+  border-radius: 20px;
+  text-align: center;
+
+  /* glass effect instead of white */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+
+  color: #e5e7eb;
+}
+
+/* ===== Header ===== */
+.quiz-header h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* ===== Timer Badge ===== */
+.timer {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #fbbf24;
+}
+
+/* ===== Question Text ===== */
+.question {
+  font-size: 1.35rem;
+  margin: 22px 0;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+/* ===== Options ===== */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===== Modern Gradient Buttons ===== */
+.options button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+
+  /* new premium gradient */
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.options button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(34, 197, 94, 0.35);
+}
+
+/* Active click */
+.options button:active {
+  transform: scale(0.98);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  .quiz-card {
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+
+  .question {
+    font-size: 1.15rem;
+  }
+
+  .quiz-header h2 {
+    font-size: 1.1rem;
+  }
+}
+
+/* ........ Result Page ......... */
+
+.result {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  padding: 20px;
+}
+.result-card {
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+.score {
+  font-size: 1.5rem;
+  margin: 15px 0;
+  font-weight: bold;
+}
+.badge {
+  font-size: 2rem;
+  margin: 20px 0;
+}
+.play-btn,
+.home-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.play-btn {
+  background: #4f46e5;
+  color: white;
+}
+.home-btn {
+  background: #e5e7eb;
+}
+.play-btn:hover {
+  background: #4338ca;
+}
+.home-btn:hover {
+  background: #d1d5db;
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+  .result-card {
+    padding: 25px;
+  }
+}
+
+
+/* ......... Leader Page....... */
+/* Full screen */
+/* ===== Page Background ===== */
+.leaderboard {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* same premium dark theme as other pages */
+  background: radial-gradient(circle at top, #0f172a, #020617 70%);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ===== Glass Card ===== */
+.leaderboard-card {
+  width: 100%;
+  max-width: 520px;
+
+  padding: 34px 28px;
+  border-radius: 20px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+
+  color: #e5e7eb;
+}
+
+/* ===== Title ===== */
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+
+  /* subtle gradient text */
+  background: linear-gradient(135deg, #22c55e, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== List ===== */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===== Row Item ===== */
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 18px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.item:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Top 3 subtle highlight ===== */
+.rank-1 {
+  border: 1px solid rgba(250, 204, 21, 0.6);
+  background: rgba(250, 204, 21, 0.12);
+}
+
+.rank-2 {
+  border: 1px solid rgba(203, 213, 225, 0.6);
+  background: rgba(203, 213, 225, 0.1);
+}
+
+.rank-3 {
+  border: 1px solid rgba(251, 146, 60, 0.6);
+  background: rgba(251, 146, 60, 0.1);
+}
+
+/* ===== Text ===== */
+.rank {
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.name {
+  flex: 1;
+  text-align: left;
+  margin-left: 10px;
+}
+
+.score {
+  color: #22c55e;
+  font-weight: 700;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 768px) {
+  .leaderboard-card {
+    padding: 28px 22px;
+  }
+
+  .title {
+    font-size: 1.8rem;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  .leaderboard {
+    padding: 16px;
+  }
+
+  .leaderboard-card {
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .item {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .name {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+
+/* ..........DashBoard Page......... */
+
+/* ===== Page Background ===== */
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1e3a8a, #020617 70%);
+  padding: 20px;
+}
+
+.dashboard-card {
+  width: 100%;
+  max-width: 760px;
+  padding: 28px 24px;
+  border-radius: 18px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+  color: white;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 18px;
+}
+
+/* ⭐ IMPORTANT — no padding here */
+.chart-box {
+  width: 100%;
+  height: 280px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  overflow: hidden;   /* prevent outside drawing */
+}
